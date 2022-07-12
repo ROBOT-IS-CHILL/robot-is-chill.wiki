@@ -27,8 +27,8 @@
 ### Colors
 > A tile can be colored in many ways.
 > 1. **Palette Index**\
->    A tile can use the render's palette to change its color.\
->    [Refer to the flags page to see how to change the palette.](./Flags)\
+>    A tile can use the render's palette to change its color.
+>    _<sup>[Refer to the flags page to see how to change the palette.](./Flags)</sup>_\
 >    The syntax for this is `{tile}:<x>/<y>`, with x and y corresponding to a 2d coordinate on the palette image.\
 >    The palette defaults to this:
 >    > ![palette_default](https://user-images.githubusercontent.com/59123926/178615091-697d664f-dbe2-4e5d-a791-5dbf3bcadd67.png)
