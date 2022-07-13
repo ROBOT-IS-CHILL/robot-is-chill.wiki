@@ -109,7 +109,7 @@ TODO: fill this in
 > > with `degrees` being the clockwise rotation of the tile.
 >
 > > **Displace**\
-> > You can displace with `:displace<x>/<y>`.\
+> > You can displace a tile with `:displace<x>/<y>`.\
 > > This displaces it `x` pixels right, and `y` pixels downwards.\
 > > There's also a few for convenience, being `land` and `norm`.\
 > > `land` moves the sprite to the bottom of its sprite bounds, moving it directly above the top of the below sprite.\
