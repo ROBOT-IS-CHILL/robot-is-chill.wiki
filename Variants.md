@@ -36,26 +36,28 @@ TODO: fill this in
 >    Since remembering all of the color indexes is pretty hard, there are shorthands for popular colors.
 >    You can use these in place of a palette index (e.g. `baba:red`).
 >    These shorthands are listed in the table below:
->    |Color Name|Palette Index|
->    |----------|-------------|
->    |`maroon`|`2/1`|
->    |`gold`|`6/2`|
->    |`red`|`2/2`|
->    |`orange`|`2/3`|
->    |`yellow`|`2/4`|
->    |`lime`|`5/3`|
->    |`green`|`5/2`|
->    |`cyan`|`1/4`|
->    |`blue`|`1/3`|
->    |`purple`|`3/1`|
->    |`pink`|`4/1`|
->    |`rosy`|`4/2`|
->    |`grey`|`0/1`|
->    |`gray`|`0/1`|
->    |`black`|`0/4`|
->    |`silver`|`0/2`|
->    |`white`|`0/3`|
->    |`brown`|`6/1`|
+>    <details><summary>Palette Shorthands</summary>
+|Color Name|Palette Index|
+|----------|-------------|
+|`maroon`|`2/1`|
+|`gold`|`6/2`|
+|`red`|`2/2`|
+|`orange`|`2/3`|
+|`yellow`|`2/4`|
+|`lime`|`5/3`|
+|`green`|`5/2`|
+|`cyan`|`1/4`|
+|`blue`|`1/3`|
+|`purple`|`3/1`|
+|`pink`|`4/1`|
+|`rosy`|`4/2`|
+|`grey`|`0/1`|
+|`gray`|`0/1`|
+|`black`|`0/4`|
+|`silver`|`0/2`|
+|`white`|`0/3`|
+|`brown`|`6/1`|
+>    </details>
 > 3. **By RGB**\
 >      _If you don't know what RGB is, watch [this video.](https://www.youtube.com/watch?v=lL0pxSslCzo)_\
 >    Of course, if you want more than just what's in the palettes, you can use RGB.\
@@ -109,6 +111,7 @@ TODO: fill this in
 > > **Rotate**\
 > > Tiles can be rotated with `:rotate<degrees>`,\
 > > with `degrees` being the clockwise rotation of the tile.
+> > Note that rotation can and will change the bounding box of a sprite.
 >
 > > **Displace**\
 > > You can displace a tile with `:displace<x>/<y>`.\
