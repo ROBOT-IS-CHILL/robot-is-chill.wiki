@@ -97,27 +97,27 @@ TODO: fill this in
 > Another shorthand is that `:in` will 
 ### Transforms
 > Tiles can be moved around, rotated, scaled, squished, whatever!\
-> All this can be done easily with these variants:\
+> All this can be done easily with these variants:
 > > **Scale**\
 > > Tiles can be scaled with `:scale[<xy>|<x>/<y>]`.\
 > > This means that `:scale2` will stretch to 2 times its original size,\
 > > `:scale1/0.5` will squish to half size on the x axis only,\
 > > and `:scale(1/3)` will squish to one third of its original size.
 >
-> > **Rotate**
+> > **Rotate**\
 > > Tiles can be rotated with `:rotate<degrees>`,\
 > > with `degrees` being the clockwise rotation of the tile.
 >
-> > **Displace**
+> > **Displace**\
 > > You can displace with `:displace<x>/<y>`.\
 > > This displaces it `x` pixels right, and `y` pixels downwards.\
 > > There's also a few for convenience, being `land` and `norm`.\
 > > `land` moves the sprite to the bottom of its sprite bounds, moving it directly above the top of the below sprite.\
 > > `norm` normalizes the sprite's position, centering it.
 > 
-> > **Free Warp**
+> > **Free Warp**\
 > > Honestly, this one is kinda confusing.\
 > > This takes each corner of a sprite, and moves it independently of the others.\
 > > This is done with `warp(<x1/y1>)(<x2/y2>)(<x3/y3>)(<x4/y4>)`, where\
-> > `x1`-`x4` and `y1`-`y4` correspond to the displacement of the top left, top right, bottom right, and bottom left corners respectively.
+> > `x1`-`x4` and `y1`-`y4` correspond to the displacement of the top left, top right, bottom right, and bottom left corners respectively.\
 > > This can't create a concave shape, as the math behind it can't handle that.
