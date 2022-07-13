@@ -118,6 +118,5 @@ TODO: fill this in
 > > **Free Warp**\
 > > Honestly, this one is kinda confusing.\
 > > This takes each corner of a tile, and moves it independently of the others.\
-> > This is done with `warp(<x1/y1>)(<x2/y2>)(<x3/y3>)(<x4/y4>)`, where\
-> > `x1`-`x4` and `y1`-`y4` correspond to the displacement of the top left, top right, bottom right, and bottom left corners respectively.\
+> > This is done with `warp(<x1/y1>)(<x2/y2>)(<x3/y3>)(<x4/y4>)`, where `x1`-`x4` and `y1`-`y4` correspond to the displacement of the top left, top right, bottom right, and bottom left corners respectively.\
 > > This can't create a concave shape, as the math behind it can't handle that.
