@@ -94,7 +94,7 @@ TODO: fill this in
 >    |`violet`|`#4422ff`|
 >    |`blurple-old`|`#7289da`|
 >    |`blurple`|`#5865f2`|
-> Another shorthand is that `:in` will 
+> Another shorthand is that `:in` will make a tile appear "inactive", as if it was text in-game that wasn't part of a rule.
 ### Transforms
 > Tiles can be moved around, rotated, scaled, squished, whatever!\
 > All this can be done easily with these variants:
