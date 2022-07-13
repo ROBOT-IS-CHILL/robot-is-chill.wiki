@@ -63,7 +63,7 @@ TODO: fill this in
 >    > `baba:#daffaf`\
 >    > ![render_2022-07-12_23 42 52](https://user-images.githubusercontent.com/59123926/178616619-80734e27-39d1-429d-935e-b2ebd6dd8eff.gif)
 > 4. **Randomly**\
->    This is kinda silly, but you can make the color of a tile change randomly per render.
+>    This is admittedly mostly useless, but you can make the color of a tile change randomly per render.
 >    You can choose between having a random RGB color, or having a random palette index.
 >    The former is done with `:random`, while the latter is done with `:randpal`.
 > 5. **By Name, but RGB**\
