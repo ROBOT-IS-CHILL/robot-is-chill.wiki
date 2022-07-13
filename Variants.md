@@ -108,8 +108,9 @@ TODO: fill this in
 >
 > > **Rotate**\
 > > Tiles can be rotated with `:rotate<degrees>`,\
-> > with `degrees` being the clockwise rotation of the tile.
-> > Note that rotation can and will change the bounding box of a sprite.
+> > with `degrees` being the clockwise rotation of the tile.\
+> > Note that rotation can and will change the bounding box of a sprite.\
+> > _**Note:** A bounding box is the area that the tile's sprite takes up, including empty space. Most tile's bounding boxes start out as 24x24._
 >
 > > **Displace**\
 > > You can displace a tile with `:displace<x>/<y>`.\
