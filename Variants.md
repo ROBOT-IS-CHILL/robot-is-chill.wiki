@@ -37,6 +37,7 @@ TODO: fill this in
 >    You can use these in place of a palette index (e.g. `baba:red`).
 >    These shorthands are listed in the table below:
 >    <details><summary>Palette Shorthands</summary>
+
 |Color Name|Palette Index|
 |----------|-------------|
 |`maroon`|`2/1`|
@@ -57,7 +58,8 @@ TODO: fill this in
 |`silver`|`0/2`|
 |`white`|`0/3`|
 |`brown`|`6/1`|
->    </details>
+
+</details>
 > 3. **By RGB**\
 >      _If you don't know what RGB is, watch [this video.](https://www.youtube.com/watch?v=lL0pxSslCzo)_\
 >    Of course, if you want more than just what's in the palettes, you can use RGB.\
