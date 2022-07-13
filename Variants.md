@@ -104,9 +104,9 @@ TODO: fill this in
 > All this can be done easily with these variants:
 > > **Scale**\
 > > Tiles can be scaled with `:scale[<xy>|<x>/<y>]`.\
-> > This means that `:scale2` will stretch to 2 times its original size,\
+> > This means that `:scale2` will grow to 2 times its original size,\
 > > `:scale1/0.5` will squish to half size on the x axis only,\
-> > and `:scale(1/3)` will squish to one third of its original size.
+> > and `:scale(1/3)` will shrink to one third of its original size.
 >
 > > **Rotate**\
 > > Tiles can be rotated with `:rotate<degrees>`,\
