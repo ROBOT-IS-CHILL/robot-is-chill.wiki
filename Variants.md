@@ -57,6 +57,7 @@ TODO: fill this in
 >    |`white`|`0/3`|
 >    |`brown`|`6/1`|
 > 3. **By RGB**\
+>      _If you don't know what RGB is, watch [this video.](https://www.youtube.com/watch?v=lL0pxSslCzo)_\
 >    Of course, if you want more than just what's in the palettes, you can use RGB.\
 >    This is done using `:#<RGB>`, where `RGB` is a hexadecimal RGB color.\
 >    For example:
@@ -94,6 +95,7 @@ TODO: fill this in
 >    |`violet`|`#4422ff`|
 >    |`blurple-old`|`#7289da`|
 >    |`blurple`|`#5865f2`|
+> **Note**\
 > Another shorthand is that `:in` will make a tile appear "inactive", as if it was text in-game that wasn't part of a rule.
 ### Transforms
 > Tiles can be moved around, rotated, scaled, squished, whatever!\
