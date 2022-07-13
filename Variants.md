@@ -2,7 +2,7 @@
 TODO: fill this in
 ***
 ### Raw Variants
-> A raw variant (e.g. direction) can be applied using `:<var>`, with `var` being a number corresponding to a variant frame.\
+> A raw variant (e.g. direction) can be applied using `:<var>`, with `var` being a number corresponding to a variant.\
 > This is hard to work with, so some shorthands are made.
 > * Direction can be specified with `:right/:r`, `:up/:u`, `:left/:l`, or `:down/:d`
 > * Animation frames can be specified with `:a[0-3]` (e.g. `a0`,`a1`)
