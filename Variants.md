@@ -36,7 +36,8 @@ TODO: fill this in
 >    Since remembering all of the color indexes is pretty hard, there are shorthands for popular colors.
 >    You can use these in place of a palette index (e.g. `baba:red`).
 >    These shorthands are listed in the table below:
->    <details><summary>Palette Shorthands</summary>
+>    <details>
+<summary>Palette Shorthands</summary>
 
 |Color Name|Palette Index|
 |----------|-------------|
