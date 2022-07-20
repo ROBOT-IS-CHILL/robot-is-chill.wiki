@@ -35,6 +35,7 @@ There are a few basics you'll want to go over:
 > * If you want an empty space, use `~`.
 > > `create - cr/eate - cre~/~ate`\
 > > ![render_2022-07-20_01 07 17](https://user-images.githubusercontent.com/59123926/179873755-5f4a9dfe-80c1-4752-80ee-fea2f4edb9a4.gif)
+>
 > If you want this text to look like a property, use the `:prop` variant.\
 > If there's in-game text you want to look like a noun, use the `:noun` variant.
 > <details><summary>(SPOILERS) Note</summary>
