@@ -30,7 +30,7 @@ There are a few basics you'll want to go over:
 > The bot can also generate text sprites! \
 > If you type a text tile that doesn't exist, the bot will generate it.\
 > * The following characters are available:\
->   `.?!'()-_0123456789cefjklmqstwxyzúбгджилпуцчшщъыьэюя`
+>   `.?!'()-_0123456789abcdefghijklmnopqrstuvwxyzúбгджилпуцчшщъыьэюя`
 > * To split the text manually, use `/` at the desired split point.
 > * If you want an empty space, use `~`.
 > > `create - cr/eate - cre~/~ate`\
