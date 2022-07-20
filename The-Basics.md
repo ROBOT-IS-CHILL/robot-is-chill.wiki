@@ -13,7 +13,6 @@ There are a few basics you'll want to go over:
 ### Tile Stacking
 > Want more than one tile in one place? The bot can do that!\
 > The z-index of a tile is determined by splitting with `&` signs.\
-> Tiles are drawn left to right, top to bottom, then per layer.
 > > `-&cursor cursor:red`\
 > > ![render_2022-07-20_00 40 02](https://user-images.githubusercontent.com/59123926/179871328-3dc0417f-aa90-4fd8-bd92-f1f67a372aa3.gif)\
 > > <sup>Note that the left cursor was drawn above the right one.</sup>
