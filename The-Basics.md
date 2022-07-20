@@ -1,7 +1,7 @@
-_This page assumes you're new to the bot. If you aren't, might be worth a read anyways._\
+_This page assumes you're new to the bot. If you aren't, might be worth a read anyways._
 ***
 So, you wanna use the bot, but you're confused on something? Anything not adding up?\
-There are a few basics you'll need to go over:
+There are a few basics you'll want to go over:
 ### Tile Positioning
 > Tiles appear in the render based on where you put them in the text.\
 > Space separates tiles horizontally, and new lines separate vertically.\
@@ -19,4 +19,7 @@ There are a few basics you'll need to go over:
 > > <sup>Note that the left cursor was drawn above the right one.</sup>
 ### Variant Basics
 > _If you want to know more about variants, [visit the Variants page.](Variants)_
-> Variants are a way of altering the appearance or influence of a tile.
+> Variants are a way of altering the appearance or influence of a tile.\
+> Variants are applied by appending them to a tile's name with a colon, like `tile:variant_one:variant_two`.
+> All variants* apply in the order you put them in.
+> For example, in `tile:v1:v3:v2`, `v1` would apply first, then `v3`, and finally `v2`.
