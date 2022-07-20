@@ -18,7 +18,7 @@ There are a few basics you'll want to go over:
 > > ![render_2022-07-20_00 40 02](https://user-images.githubusercontent.com/59123926/179871328-3dc0417f-aa90-4fd8-bd92-f1f67a372aa3.gif)\
 > > <sup>Note that the left cursor was drawn above the right one.</sup>
 ### Variant Basics
-> _<sup>If you want to know more about variants, [visit the Variants page.](Variants)</sup>_\
+> _If you want to know more about variants, [visit the Variants page.](Variants)_\
 > Variants are a way of altering the appearance or influence of a tile.\
 > Variants are applied by appending them to a tile's name with a colon, like `tile:variant_one:variant_two`.\
 > All variants* apply in the order you put them in.\
