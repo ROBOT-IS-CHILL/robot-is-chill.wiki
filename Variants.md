@@ -229,3 +229,12 @@ TODO: fill this in
 > > ![render_2022-07-13_23 28 10](https://user-images.githubusercontent.com/59123926/178853940-9aaaca65-25b8-443d-8951-3b74547c2c2d.gif)
 
 </details>
+
+<details><summary>
+
+### Color Indexing
+</summary>
+
+> WIP
+
+</details>
