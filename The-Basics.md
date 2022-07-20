@@ -22,3 +22,16 @@ There are a few basics you'll want to go over:
 > Variants are applied by appending them to a tile's name with a colon, like `tile:variant_one:variant_two`.\
 > All variants[*](## "This doesn't apply to :prop because it's coded really jankily. I need to get around to redoing that...") apply in the order you put them in.\
 > For example, in `tile:v1:v3:v2`, `v1` would apply first, then `v3`, and finally `v2`.
+### Text
+> Text can be accessed by prefixing a tile with or `rule_`, `text_`.\
+> There's also `=rule`, which has this on by default. You can get tiles here with `tile_`.\
+> If you don't feel like remembering, the `$` character gets replaced by either `text_` or `tile_`, depending on the command.
+> 
+> The bot can also generate text sprites! \
+> If you type a text tile that doesn't exist, the bot will generate it.\
+> * The following characters are available:\
+>   `.?!'()-_0123456789cefjklmqstwxyzúбгджилпуцчшщъыьэюя`
+> * To split the text manually, use `/` at the desired split point.
+> * If you want an empty space, use `~`.
+> > `create - cr/eate - cre~/~ate`\
+> > ![render_2022-07-20_01 07 17](https://user-images.githubusercontent.com/59123926/179873755-5f4a9dfe-80c1-4752-80ee-fea2f4edb9a4.gif)
