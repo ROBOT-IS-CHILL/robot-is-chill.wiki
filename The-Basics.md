@@ -1,4 +1,4 @@
-_This page assumes you're new to the bot. If you aren't, might be worth a read anyways._
+**_This page assumes you're new to the bot. If you aren't, might be worth a read anyways._**
 ***
 So, you wanna use the bot, but you're confused on something? Anything not adding up?\
 There are a few basics you'll want to go over:
