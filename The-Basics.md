@@ -20,5 +20,5 @@ There are a few basics you'll want to go over:
 > _**If you want to know more about variants, [visit the Variants page.](Variants)**_\
 > Variants are a way of altering the appearance or influence of a tile.\
 > Variants are applied by appending them to a tile's name with a colon, like `tile:variant_one:variant_two`.\
-> All variants* apply in the order you put them in.\
+> All variants[*](## "This doesn't apply to :prop because it's coded really jankily. I need to get around to redoing that...") apply in the order you put them in.\
 > For example, in `tile:v1:v3:v2`, `v1` would apply first, then `v3`, and finally `v2`.
