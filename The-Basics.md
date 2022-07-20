@@ -28,7 +28,7 @@ There are a few basics you'll want to go over:
 > If you don't feel like remembering, the `$` character gets replaced by either `text_` or `tile_`, depending on the command.
 > 
 > The bot can also generate text sprites! \
-> If you type a text tile that doesn't exist, the bot will generate it.\
+> If you type a text tile that doesn't exist, the bot will generate it.
 > * The following characters are available:\
 >   `.?!'()-_0123456789abcdefghijklmnopqrstuvwxyzúбгджийлпуфцчшщъыьэюяё`
 > * To split the text manually, use `/` at the desired split point.
