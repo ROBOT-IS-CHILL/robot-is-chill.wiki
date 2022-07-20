@@ -12,7 +12,7 @@ There are a few basics you'll want to go over:
 > > ![render_2022-07-20_00 35 53](https://user-images.githubusercontent.com/59123926/179870997-ae20939b-5e3f-4bb2-b0c5-14bd1c3ab1cd.gif)
 ### Tile Stacking
 > Want more than one tile in one place? The bot can do that!\
-> The z-index of a tile is determined by splitting with `&` signs.\
+> The z-index of a tile is determined by splitting with `&` signs.
 > > `-&cursor cursor:red`\
 > > ![render_2022-07-20_00 40 02](https://user-images.githubusercontent.com/59123926/179871328-3dc0417f-aa90-4fd8-bd92-f1f67a372aa3.gif)\
 > > <sup>Note that the left cursor was drawn above the right one.</sup>
