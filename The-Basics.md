@@ -1,0 +1,22 @@
+_This page assumes you're new to the bot. If you aren't, might be worth a read anyways._\
+***
+So, you wanna use the bot, but you're confused on something? Anything not adding up?\
+There are a few basics you'll need to go over:
+### Tile Positioning
+> Tiles appear in the render based on where you put them in the text.\
+> Space separates tiles horizontally, and new lines separate vertically.\
+> An empty tile can be put with `-`.
+> > `baba keke me`\
+> > `fofo - jiji`\
+> > `it badbad monster`\
+> > ![render_2022-07-20_00 35 53](https://user-images.githubusercontent.com/59123926/179870997-ae20939b-5e3f-4bb2-b0c5-14bd1c3ab1cd.gif)
+### Tile Stacking
+> Want more than one tile in one place? The bot can do that!\
+> The z-index of a tile is determined by splitting with `&` signs.\
+> Tiles are drawn left to right, top to bottom, then per layer.
+> > `-&cursor cursor:red`\
+> > ![render_2022-07-20_00 40 02](https://user-images.githubusercontent.com/59123926/179871328-3dc0417f-aa90-4fd8-bd92-f1f67a372aa3.gif)\
+> > <sup>Note that the left cursor was drawn above the right one.</sup>
+### Variant Basics
+> _If you want to know more about variants, [visit the Variants page.](Variants)_
+> Variants are a way of altering the appearance or influence of a tile.
