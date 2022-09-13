@@ -51,7 +51,7 @@ TODO: fill this in
 > > 
 > > ![render_2022-07-13_23 33 54](https://user-images.githubusercontent.com/59123926/178854430-d2276e87-66ad-48db-9249-5fef3db9d764.gif)
 > 
-> > `:letter` makes the text appear as a 2-long letter. This only works for 2-long text.
+> > `:letter` makes the text appear as a 2-long letter. This only works for 1 or 2-long text.
 > > 
 > > `text_me:letter`
 > > 
